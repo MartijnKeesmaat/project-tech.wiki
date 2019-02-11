@@ -25,3 +25,41 @@ For the user intentions, I wrote down 5 points that I thought were the main requ
 3. Meet people in my area
 4. Know if the site is secure
 5. Know if the site works for other people
+
+## User search
+- Partner
+- Serious relation
+- Long term relation
+- Short term relation 
+- 50+
+- Millennial
+- Bachelor degree
+- Secure
+- Reliable
+- Male / Female
+
+## User actions
+TODO: look at [this](http://cmdmethods.nl/cards/stepping-stones/design-specification) 
+- Register account
+- Login
+- Fill in profile
+    - Add avatar
+    - Add photo's
+    - Add bio
+- Add preferences
+- See matches
+- Add/connect/invite other users
+- Chat
+
+## Define playful user interactions
+...
+
+## Persona
+TODO [Persona](http://cmdmethods.nl/cards/stepping-stones/persona)
+
+## User journeys
+...
+
+## Branding Style Guide / Moodboard
+TODO [Moodboard](http://cmdmethods.nl/cards/stepping-stones/mood-board)
+
