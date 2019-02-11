@@ -1,5 +1,6 @@
 # Table of contents
 - [Competitive analyses](https://github.com/MartijnKeesmaat/project-tech/wiki#competitive-analyses)
+- [User intentions](https://github.com/MartijnKeesmaat/project-tech/wiki#user-intentions)
 
 # Competitive analyses
 ![Competitive analyses](https://ucb3a3c790d7cc482a2e5f13ba12.previews.dropboxusercontent.com/p/thumb/AAW8oHNzanH5b_7NWrHjurPK-VdVllIINEd2npRgUiMh4mBDRS3KbP9guesNtvI9Mm_3qATTIelk8GfwalU3HRdgFsqu9TvfKOzggs2BuUqHYKCt0HJ-lNEtMjiXpuuC42QUEIGSfvhjWMi1VwO_BzLtgRjjV_uRARmhz6Zh6lfH9wTxE41OhO-ww74hAwR9JUnCv4AEqPSDoqFqT_y3NtWhkeldP8vv_oMQHr7fQ_e-Do1jxyZwE2vGk7HTKy1Wb3zAowGsFOUicxdhvXxvBIMyynSQaauzRAb6dHEMKtlRqUtvLx55PiA9N9XaKVEbHoZ5Pr_XtDaporyZhd_HN-yBXJiyHWgAcCucYWf4otsZmw/p.png?size_mode=5)
