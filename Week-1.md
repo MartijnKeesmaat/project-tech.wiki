@@ -3,7 +3,7 @@
 - [User intentions](https://github.com/MartijnKeesmaat/project-tech/wiki#user-intentions)
 
 ## Competitive analyses
-![Competitive analyses](https://ucb3a3c790d7cc482a2e5f13ba12.previews.dropboxusercontent.com/p/thumb/AAW8oHNzanH5b_7NWrHjurPK-VdVllIINEd2npRgUiMh4mBDRS3KbP9guesNtvI9Mm_3qATTIelk8GfwalU3HRdgFsqu9TvfKOzggs2BuUqHYKCt0HJ-lNEtMjiXpuuC42QUEIGSfvhjWMi1VwO_BzLtgRjjV_uRARmhz6Zh6lfH9wTxE41OhO-ww74hAwR9JUnCv4AEqPSDoqFqT_y3NtWhkeldP8vv_oMQHr7fQ_e-Do1jxyZwE2vGk7HTKy1Wb3zAowGsFOUicxdhvXxvBIMyynSQaauzRAb6dHEMKtlRqUtvLx55PiA9N9XaKVEbHoZ5Pr_XtDaporyZhd_HN-yBXJiyHWgAcCucYWf4otsZmw/p.png?size_mode=5)
+![Competitive analyses](https://uc72116eb05c13b3bbceb2efa5db.previews.dropboxusercontent.com/p/thumb/AAU5fCvkinPlsJEC4-ZYW66ch6L53iyz5WYPoOSrfUp1Cd2YLtbNvko0k2uOFPWS3-kLgWE3wfHckVF2TCSlITdiK4BzKRpRvHAJZcbDBXUxLtc9Um65iBGoiWqq8ncLC1d14Tw5GfDeEszETD9ye8pXyf9i0GBcvHk8RjFV8bVTSe240i-IVI0qYz0E1cNo-XavjKNzCixwTIMNtoA0eTpmszuXJr2RES74Lk6CsBVCkQS7YqRs6hprz0qwI3xCKVqk8GG-KIyPOX8HtdAap68uu9EJOm1kRCJb0AcNj1npYBI_roIbPRlzdTtDPNfsEHsNNVEM9nInIaF6E-QTYiWZEMzFaWxAI0ywW5L6VnGkTQ/p.png?size=2048x1536&size_mode=3)
 [👉See the analyses](https://www.notion.so/bd0ef668463c4a6f9cb426db985875ed)
 
 ### Conclusion
@@ -39,7 +39,6 @@ For the user intentions, I wrote down 5 points that I thought were the main requ
 - Male / Female
 
 ## User actions
-TODO: look at [this](http://cmdmethods.nl/cards/stepping-stones/design-specification) 
 - Register account
 - Login
 - Fill in profile
@@ -52,14 +51,11 @@ TODO: look at [this](http://cmdmethods.nl/cards/stepping-stones/design-specifica
 - Chat
 
 ## Define playful user interactions
-...
+- Swiping
+- Games
+- Ranking
 
 ## Persona
-TODO [Persona](http://cmdmethods.nl/cards/stepping-stones/persona)
-
-## User journeys
-...
-
-## Branding Style Guide / Moodboard
-TODO [Moodboard](http://cmdmethods.nl/cards/stepping-stones/mood-board)
+![Temp persona](https://community.uxmastery.com/uploads/db4094/original/2X/0/0abff553add03eb9d4ad95d45087aad8b2b99ad4.jpg)
+Temp. persona
 
