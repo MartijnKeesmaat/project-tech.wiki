@@ -56,6 +56,5 @@ For the user intentions, I wrote down 5 points that I thought were the main requ
 - Ranking
 
 ## Persona
-![Temp persona](https://community.uxmastery.com/uploads/db4094/original/2X/0/0abff553add03eb9d4ad95d45087aad8b2b99ad4.jpg)
-Temp. persona
+?
 
