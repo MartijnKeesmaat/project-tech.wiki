@@ -55,6 +55,3 @@ For the user intentions, I wrote down 5 points that I thought were the main requ
 - Games
 - Ranking
 
-## Persona
-?
-
