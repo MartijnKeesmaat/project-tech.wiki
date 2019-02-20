@@ -1,3 +1,4 @@
+## goals
 During this project, I have developed a few learning goals. I find it important to have personal goals to motivate myself and get the most out of the time I have to gain new knowledge and skills. The goals are:
 
 - Programming paradigms
@@ -8,5 +9,5 @@ During this project, I have developed a few learning goals. I find it important 
 
 
 
-# Process
+## Process
 [Week 1](https://github.com/MartijnKeesmaat/project-tech/wiki/Week-1)
