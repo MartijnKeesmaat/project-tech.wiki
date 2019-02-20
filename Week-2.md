@@ -54,9 +54,12 @@ I will use the profile [Kaspersky.com](https://www.kaspersky.com/blog/online-dat
 Registering
 Functionalities
 
-Create a sitemap of all the relevant pages of your feature. You can use google drawings or OmniGraffle to create an overview
+# Page overview
+[👉 See the interactive version](https://www.dropbox.com/s/0x0djo7tuv2qrra/Schermafdruk%202019-02-20%2016.06.03.png?dl=0)
 
-Sketch some wireframes (or wireflows) of the interface. These can be rough sketches or more hi-fi. Find a fidelity that suits you.
+![Wireflow 1](https://previews.dropbox.com/p/thumb/AAXtoeAfUgguRkH67ZzHAu2UD-cWkYHqY99hVEBddNaNnOASGq4Wpa2yMdilCN_PilBxt7v2UeHHSf3pmWoa2Q1VvbbEuFXPGSiEXT1dZVEtknpK_-TnSe93lLOyNWV0ULrF8dwm4l_zcsLrbhjRTlEq-rqOEJmlAqMG2rsl-r6P4Vz1jRYuv_5PSUMQzSvxpElhiDYR9HVbpyNT_yP26JbrGxYJNo_MNbnGQT_8aOqOcrU7xW-kDYdyY6TodLG5LAfm16LAd2bXWIlItp5wJSlYF5gd9tPSmvVaU-D6AFVurYLzM2dtI-gEJK9ybsClU93xFFbdD1nruhiFqrpT6YFb/p.png?size_mode=5)
+![b](https://previews.dropbox.com/p/thumb/AAXX2GRNy4J_cjOlMyAGGN9yoZH81EXGy0q5FuoCr_jfzySqifjMapXe3AH1T8AMeIg5gOLTNP4wqyy4OU41CoUuez9Ek6ruAsJQqP5cpGmq-a_9umm5AU35g8aA4ixQGIh-aYUfbPgVSpHxG2MqKv-eTTRudX3J8nJci-bCKdfuS38ZLonsDnxG4Iyi866t2b-ElhvYwTws0AEIj7Jn1fyJ63IPuJJmevl9Hv1WL2Cj5jJNlVS6usVAZO9KNgh8iX9tBJWUrC8zlHNL4U972wgs8JjmNMY03GKpORfRE113_vDh0RtZbuE6BLrWvEdmI0Q0BMd4yZvPQYAvIRZ0PcSU/p.png?size_mode=5)
+![c](https://previews.dropbox.com/p/thumb/AAUOAJm-I_izobQPfasgl0GHdNmfGal35mQbdccnswp3pndpuMUMHWavL96HtAo9i1i5P0gmmbRIrr0xayzhP4d_Zrd9OHzcPz52LHPJ5SubF327pJJL-6Z07eNiLg1jwdNyGiOIupyv6lGZWBRA0HKfdDcEttABmh0ctd5dXAxlGUtjMGWSY4p23akEbWewTpwwMMADwUOPS1x-5lMVR9ZcOKnieuCtfGIoRP7Qmbc3reFBGgULMQfLKRubQsfWRs3o-XEiJaWHSDFVhgC_ZsYkVxNwPqQNM2gIKqmFMlyYIfJGZOZOdZbCjRvoykxfYYH3omwRqZHSTWY1l8pqJpQx/p.png?size_mode=5)
 
 Turn your wireflow into static HTML pages. Do an HTML breakdown of your wireframe to see which semantic HTML elements you need. Ten create the HTML page for your feature.
 
