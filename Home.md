@@ -7,7 +7,7 @@ During this project, I have developed a few learning goals. I find it important 
 - Get more comfortable with the command line (specifically GIT)
 - Get familiar with JS design patterns
 
-
+<br>
 
 ## Process
 [Week 1](https://github.com/MartijnKeesmaat/project-tech/wiki/Week-1)
