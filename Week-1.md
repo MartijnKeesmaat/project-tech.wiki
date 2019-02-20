@@ -2,9 +2,9 @@
 - [Competitive analyses](https://github.com/MartijnKeesmaat/project-tech/wiki#competitive-analyses)
 - [User intentions](https://github.com/MartijnKeesmaat/project-tech/wiki#user-intentions)
 
-## Competitive analyses
-![Competitive analyses](https://uc72116eb05c13b3bbceb2efa5db.previews.dropboxusercontent.com/p/thumb/AAU5fCvkinPlsJEC4-ZYW66ch6L53iyz5WYPoOSrfUp1Cd2YLtbNvko0k2uOFPWS3-kLgWE3wfHckVF2TCSlITdiK4BzKRpRvHAJZcbDBXUxLtc9Um65iBGoiWqq8ncLC1d14Tw5GfDeEszETD9ye8pXyf9i0GBcvHk8RjFV8bVTSe240i-IVI0qYz0E1cNo-XavjKNzCixwTIMNtoA0eTpmszuXJr2RES74Lk6CsBVCkQS7YqRs6hprz0qwI3xCKVqk8GG-KIyPOX8HtdAap68uu9EJOm1kRCJb0AcNj1npYBI_roIbPRlzdTtDPNfsEHsNNVEM9nInIaF6E-QTYiWZEMzFaWxAI0ywW5L6VnGkTQ/p.png?size=2048x1536&size_mode=3)
-[👉See the analyses](https://www.notion.so/bd0ef668463c4a6f9cb426db985875ed)
+<br>
+
+![Competitive analyses](https://uce9c4ce90747f6ea6096bd03307.previews.dropboxusercontent.com/p/thumb/AAXLsQpWsjNCHzymO8w8BkQCqxlXNcKwgBUrVELJWG4lYiEbh_qMAz_Q5d1WexAMq7fku5RqMq07JhCKsy5qj3U5y2_M6_JEM2vXbf7KtVigCNC6pC3ZrHfZKFtJQFCWocDdAGZM3PALwSkDXK67EyYjFRc5DYsAsQfeBazUDkviJAiLpTjhhJXVatr61hVNLd5Al4mrb2Oq_lYYyj6B8yFtKAYLgXEvcVuYfZrXAsQTVbsHI--zL5bLIW9x8luesAcPROYjtUhT29agn81FUJ7_eYUtggo2Zg5amxDJwkzdQmYyMltJLFKk5e63DBs1J0b_uDlFqM5fLjbnvnzqgmLd0V7XxF_QDUhK3RIRFd_IZg/p.png?size=2048x1536&size_mode=3) <br>
 
 ### Conclusion
 Every site I looked at claimed to have the best algorithm to find the most personally correct matches. Also, most sites claimed to be secure and that they would only use your data to find a match. It's important to let people know their data is secure and won't be sold to other companies. 
@@ -14,6 +14,8 @@ The sites above all looked outdated to me, with the exception of [lexa.nl](https
 Sites like [zoosk.com](https://www.zoosk.com/) and [pepper.nl](https://www.pepper.nl/) showed very little content on their homepage. Even when I started looking at other pages, it was hard to find information about the site. Because of this, the site failed to inform me and I clicked away after ~10 seconds. 
 
 Finally, [elitedating.nl](http://elitedating.nl/) showed a lot of stock photos and fake looking testimonials. This made the site look like a scam. It felt as if the site didn't actually have made matches with people, therefore they used stock photos.
+
+[👉See the analyses](https://www.notion.so/bd0ef668463c4a6f9cb426db985875ed)
 
 ## User intentions
 For the user intentions, I wrote down 5 points that I thought were the main requirements that someone has when looking at dating sites. The first being the most important requirement, the second and third are nice to have and the last two are important to be implemented but are not the goals of a user.
