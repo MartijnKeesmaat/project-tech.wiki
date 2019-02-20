@@ -11,3 +11,4 @@ During this project, I have developed a few learning goals. I find it important 
 
 ## Process
 [Week 1](https://github.com/MartijnKeesmaat/project-tech/wiki/Week-1)
+[Week 1](https://github.com/MartijnKeesmaat/project-tech/wiki/Week-2)
