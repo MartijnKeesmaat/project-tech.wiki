@@ -50,20 +50,21 @@ I will use the profile [Kaspersky.com](https://www.kaspersky.com/blog/online-dat
 - When I am the first login in, I want to create a profile, so I can have the opportunity to show the best side of myself.
 - When I am looking for potential relations, I want to be able to filter the results, so I can have an influence on the results I am searching for. For example finding people that live close to me, or people that are close to me in age.
 
-
-Registering
-Functionalities
+<br>
 
 # Page overview
-[👉 See the interactive version](https://www.dropbox.com/s/0x0djo7tuv2qrra/Schermafdruk%202019-02-20%2016.06.03.png?dl=0)
 
-![Wireflow 1](https://previews.dropbox.com/p/thumb/AAXtoeAfUgguRkH67ZzHAu2UD-cWkYHqY99hVEBddNaNnOASGq4Wpa2yMdilCN_PilBxt7v2UeHHSf3pmWoa2Q1VvbbEuFXPGSiEXT1dZVEtknpK_-TnSe93lLOyNWV0ULrF8dwm4l_zcsLrbhjRTlEq-rqOEJmlAqMG2rsl-r6P4Vz1jRYuv_5PSUMQzSvxpElhiDYR9HVbpyNT_yP26JbrGxYJNo_MNbnGQT_8aOqOcrU7xW-kDYdyY6TodLG5LAfm16LAd2bXWIlItp5wJSlYF5gd9tPSmvVaU-D6AFVurYLzM2dtI-gEJK9ybsClU93xFFbdD1nruhiFqrpT6YFb/p.png?size_mode=5)
-![b](https://previews.dropbox.com/p/thumb/AAXX2GRNy4J_cjOlMyAGGN9yoZH81EXGy0q5FuoCr_jfzySqifjMapXe3AH1T8AMeIg5gOLTNP4wqyy4OU41CoUuez9Ek6ruAsJQqP5cpGmq-a_9umm5AU35g8aA4ixQGIh-aYUfbPgVSpHxG2MqKv-eTTRudX3J8nJci-bCKdfuS38ZLonsDnxG4Iyi866t2b-ElhvYwTws0AEIj7Jn1fyJ63IPuJJmevl9Hv1WL2Cj5jJNlVS6usVAZO9KNgh8iX9tBJWUrC8zlHNL4U972wgs8JjmNMY03GKpORfRE113_vDh0RtZbuE6BLrWvEdmI0Q0BMd4yZvPQYAvIRZ0PcSU/p.png?size_mode=5)
-![c](https://previews.dropbox.com/p/thumb/AAUOAJm-I_izobQPfasgl0GHdNmfGal35mQbdccnswp3pndpuMUMHWavL96HtAo9i1i5P0gmmbRIrr0xayzhP4d_Zrd9OHzcPz52LHPJ5SubF327pJJL-6Z07eNiLg1jwdNyGiOIupyv6lGZWBRA0HKfdDcEttABmh0ctd5dXAxlGUtjMGWSY4p23akEbWewTpwwMMADwUOPS1x-5lMVR9ZcOKnieuCtfGIoRP7Qmbc3reFBGgULMQfLKRubQsfWRs3o-XEiJaWHSDFVhgC_ZsYkVxNwPqQNM2gIKqmFMlyYIfJGZOZOdZbCjRvoykxfYYH3omwRqZHSTWY1l8pqJpQx/p.png?size_mode=5)
+![Wireflow 1](https://uce4adcaf1a1768c24b847e25b2b.previews.dropboxusercontent.com/p/thumb/AAVR46MA7OpzI0qch9WvH0mP3ou8hmw5IheAVrY0JJojTEND3gkCf5Lak76rfs97jpQGSSghJyldkuWkSRsaZWUYq6D4dRA1lSLKbBQL5Zz3Xsol4n29OuAv80419ldFMMDNlIQzVkEF84rdijBQxpqwqq3UGcd0Mn-5HqT0YhTpgJUNNia32LkI7RYKNvBb34vx9tgpL6Qrun2NAjM2uCLJs5dLQ6gw5AZSeZ5_YU9pJ1G3Q7kIff8yuGD_9TdpZXvweq0EYOm8JQTBNY9gVJIbSp0sta2vAP8C8zcJBF9ebID2GoBO4m1qvZNhLw-KQpcrjMTEyPlGeRWvALb1a2Rza5m3WfrZn_Fbto_BXSj3lA/p.png?size_mode=5)
 
+![b](https://uc1aa73436d2a284ef8296e1ca54.previews.dropboxusercontent.com/p/thumb/AAUuiuTPPPxTRBAEMfE2xYJfbS9nwfA1_2-V4Zd_RH9HTOQrTqCoX7uAZXBaA-IgEiiZi_McmW7jWGy1YtNIBruj3GFVsWgkwk9pFyYpgGN8WkmtkEBN1N1TT8EOtv7jcBaVitvxCdSTlJhR0cSF6bn-pQg0eGHk2E78XsztxjGTKYinVpVn_2CED2Q8ISFXfIYzryDFvPyk-GtNnIT20FsyNz18cECQUXvfxqjkEdo_gk2U-I30JRrjBOfHPjAUK47NCvsMcSrlZ75A3w8xwD86htF08SKSKJs7RzeIis4kirNniRwsp_4p5JWLh9BQBRgiirLi1b5PLX1MjnJY9TwV-kK9lInuMAMNEkOxMKEKmg/p.png?size_mode=5)
+
+![c](https://uca592d08afce1dcd876474e699c.previews.dropboxusercontent.com/p/thumb/AAVI3JlbOicv7fFWMIJSDuV1OPpUyOlWty1chcU_0WnmDij0k0w7cv70ud2KlDCxAm3DjsDbqoIrPzefrPlGy_7PDkpo8ZUxHlfyrMIof_Z5zXH8uLYTQHcLQyugz2kkMcyDV58Ytq-BXg6dhtT8mPJCHfm9EOGnlbZeMBHdbjbgy5v8UWTj-6Khhv6cNyBxGDerz_NDdYB3yaMwPEd496xPKS_653dzoKerx4lB1584rf6GXMOCUd2iggfDnnknJZgkzkpf9N40z9cMZpHEE-XYBaFbowJoCGT_Cvws0eOg7IIV4RnTL4LM-Mgr-igv1fjf_nkJJqbr_ZOnyBxtg3brj0ntiLnPxOE2-GYjxY8nRA/p.png?size_mode=5)
+
+# Static HTML 
 Turn your wireflow into static HTML pages. Do an HTML breakdown of your wireframe to see which semantic HTML elements you need. Ten create the HTML page for your feature.
 
 Add some presentational CSS. You've already done some branding research so you're already able to set-up some basic styles. Think about colors, fonts etc.
 
+[👉 See the interactive version](https://www.dropbox.com/s/0x0djo7tuv2qrra/Schermafdruk%202019-02-20%2016.06.03.png?dl=0)
 
 Profile - optional
