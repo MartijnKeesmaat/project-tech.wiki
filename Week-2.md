@@ -85,12 +85,3 @@ Below you will see some of the first iterations of the site. The goal of these w
 ![](https://uca9f7b7e7e8e6d0776c494d0f7c.previews.dropboxusercontent.com/p/thumb/AAWbg2PMZIyyUFGfigYYa8Df0OCT5LidQXMdQGeIkFrYQVQyYxP4ZLY3XuRhIpktAGA02XIBCbK7gMDJmqEZUT40CQS4MmguAwC74As_a_CMz8w6dZpA-nKqI2hBehNupFjyPZBe5XtP2nrxGqO44WtEOqpes3XTzmUORCmjEsvfyK2Ul_fk6sz9teZmPEZwzkVIntxE2arl6aEGX2s70utPxXZvPFQO2ZLmsGzkK5ocq1njFhuDKOyUYzO2iy_SYucH6Ja1kda0jwbxVDqaQ7dN/p.jpeg?size_mode=5)
 
 <br>
-
-# Static HTML 
-Turn your wireflow into static HTML pages. Do an HTML breakdown of your wireframe to see which semantic HTML elements you need. Ten create the HTML page for your feature.
-
-Add some presentational CSS. You've already done some branding research so you're already able to set-up some basic styles. Think about colors, fonts etc.
-
-
-
-# Profile - optional
