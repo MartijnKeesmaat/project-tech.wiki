@@ -73,6 +73,19 @@ Below are the first sketches of the dating site. These were made to get a better
 
 <br>
 
+# Design v1
+Below you will see some of the first iterations of the site. The goal of these was to get a better idea of what content and functionalities I want on the site. This also helps for setting up the code, which I can now do more easily with this high fidelity design.
+
+<br>
+
+![](https://ucd4dec3e14690eda6eb90b0d0c3.previews.dropboxusercontent.com/p/thumb/AAWL49tqS6gJItUFDTQP8K7-23aHEQB5v0koitNuk3FcwkPeXObUjhEZ8KpOpPrKsyW0vqfJ-P_ffIX9s7dijC4wOyogYKLef9qfMH2GH5G1IaBVeVs0fiY8GXDPz5oUXfRf0CPRgqsAoKJS3Z5hA4oGyCkSU9lJZ2i7hJSpyvAuFMeGzR-T2zyzPukuEHvcRdFcLfavGc5jxJpfKzLBSN3BtVIJ7cnjlrgCQO4NlN4nTB9Qq7ldd8yjMs6yq2MAjFEsvoGzPw8wu8xGab1FDmRP/p.jpeg?size=2048x1536&size_mode=3)
+
+<br>
+
+![](https://uca9f7b7e7e8e6d0776c494d0f7c.previews.dropboxusercontent.com/p/thumb/AAWbg2PMZIyyUFGfigYYa8Df0OCT5LidQXMdQGeIkFrYQVQyYxP4ZLY3XuRhIpktAGA02XIBCbK7gMDJmqEZUT40CQS4MmguAwC74As_a_CMz8w6dZpA-nKqI2hBehNupFjyPZBe5XtP2nrxGqO44WtEOqpes3XTzmUORCmjEsvfyK2Ul_fk6sz9teZmPEZwzkVIntxE2arl6aEGX2s70utPxXZvPFQO2ZLmsGzkK5ocq1njFhuDKOyUYzO2iy_SYucH6Ja1kda0jwbxVDqaQ7dN/p.jpeg?size_mode=5)
+
+<br>
+
 # Static HTML 
 Turn your wireflow into static HTML pages. Do an HTML breakdown of your wireframe to see which semantic HTML elements you need. Ten create the HTML page for your feature.
 
