@@ -38,7 +38,7 @@ People are concerned for their safety when they date online, with some of the ma
 I will use the profile [Kaspersky.com](https://www.kaspersky.com/blog/online-dating-report/) defined and this job posting from [WKL Consultancy](https://nl.linkedin.com/jobs/view/1103724642) as a basis for my target audience during this project:
 - 34 years old
 - Male
-- Device-savvy, has mobile devices
+- Device-savvy and has mobile devices
 - Works full-time
 - Works as an Engineering Manager at WKL Consultancy, Amsterdam
 - Specialized in linking scientists with the academic information needed for research.
@@ -49,6 +49,7 @@ I will use the profile [Kaspersky.com](https://www.kaspersky.com/blog/online-dat
 - When I come home from my job as an Engineering Manager as I'm watching a Netflix show om my ChromeCast, I want to find potential relations, so I can Netflix and chill with someone.
 - When I am the first login in, I want to create a profile, so I can have the opportunity to show the best side of myself.
 - When I am looking for potential relations, I want to be able to filter the results, so I can have an influence on the results I am searching for. For example finding people that live close to me, or people that are close to me in age.
+- When I come across a profile of someone I am interested in, I want to have an easy way to approach that person, So I can easily start a conversation.
 
 <br>
 
